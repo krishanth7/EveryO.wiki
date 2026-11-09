@@ -1,3 +1,7 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
@@ -8,7 +12,7 @@
 **Compute · Execute · Accelerate · Validate**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![EveryO](https://img.shields.io/badge/EveryO-v0.2.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
+[![EveryO](https://img.shields.io/badge/EveryO-v0.5.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
 [![NumPy](https://img.shields.io/badge/NumPy-CPU%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![CUDA](https://img.shields.io/badge/CUDA-Optional%20GPU-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
 [![License](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/LICENSE)
