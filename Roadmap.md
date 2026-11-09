@@ -1,3 +1,7 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
@@ -8,7 +12,7 @@
 **Build · Validate · Improve · Scale · Evolve**
 
 [![Roadmap](https://img.shields.io/badge/Original_Roadmap-10%2F10_Implemented-16A34A?style=for-the-badge)](https://github.com/krishanth7/EveryO)
-[![Version](https://img.shields.io/badge/Declared_Version-0.2.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/pyproject.toml)
+[![Version](https://img.shields.io/badge/Declared_Version-0.5.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/pyproject.toml)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/LICENSE)
 
@@ -20,7 +24,7 @@
 
 **Project Maintainer:** [@krishanth7](https://github.com/krishanth7)
 
-**Authoritative Roadmap:** [README.md — Roadmap](https://github.com/krishanth7/EveryO#-roadmap--all-shipped)
+**Authoritative Roadmap:** [README.md — Roadmap](https://github.com/krishanth7/EveryO/blob/main/CHANGELOG.md)
 
 </div>
 
@@ -1206,7 +1210,7 @@ Do not fabricate completion dates, benchmarks, or validation results.
 | Resource | Link |
 |:---|:---|
 | EveryO Repository | [GitHub](https://github.com/krishanth7/EveryO) |
-| Original Roadmap | [README.md](https://github.com/krishanth7/EveryO#-roadmap--all-shipped) |
+| Original Roadmap | [README.md](https://github.com/krishanth7/EveryO/blob/main/CHANGELOG.md) |
 | Changelog | [CHANGELOG.md](https://github.com/krishanth7/EveryO/blob/main/CHANGELOG.md) |
 | Project Configuration | [pyproject.toml](https://github.com/krishanth7/EveryO/blob/main/pyproject.toml) |
 | Architecture | [docs/architecture.md](https://github.com/krishanth7/EveryO/blob/main/docs/architecture.md) |
