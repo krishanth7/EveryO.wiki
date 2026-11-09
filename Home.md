@@ -1,7 +1,15 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
 # EveryO
+
+**Current public release: [v0.5.0](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0)**
+
+**Explore by workflow:** [Install](Installation) · [First Program](Quick-Start) · [Training](Model-Training) · [Validation](Numerical-Accuracy-and-Validation) · [Deployment Boundaries](Model-Deployment-and-Inference)
 
 ### The Open Machine Learning & Deep Learning Framework
 
@@ -10,14 +18,14 @@
 [![GitHub](https://img.shields.io/badge/GitHub-EveryO-181717?style=for-the-badge&logo=github)](https://github.com/krishanth7/EveryO)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/LICENSE)
-[![Version](https://img.shields.io/badge/Version-0.2.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
+[![Version](https://img.shields.io/badge/Version-0.5.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
 [![Development](https://img.shields.io/badge/Status-Alpha-F59E0B?style=for-the-badge)](https://github.com/krishanth7/EveryO)
 
 **An open-source Python framework for machine learning, automatic differentiation, neural networks, and accelerated computation.**
 
 *Designed for developers, researchers, students, and engineers who want to understand and build intelligent systems.*
 
-[**Get Started**](Getting-Started) · [**Architecture**](Framework-Architecture) · [**API Reference**](API-Reference) · [**Roadmap**](Project-Roadmap) · [**Contribute**](https://github.com/krishanth7/EveryO/blob/main/CONTRIBUTING.md)
+[**Get Started**](Getting-Started) · [**Architecture**](Framework-Architecture) · [**API Reference**](API-Reference) · [**Roadmap**](Development-Roadmap) · [**Contribute**](https://github.com/krishanth7/EveryO/blob/main/CONTRIBUTING.md)
 
 ---
 
@@ -30,7 +38,7 @@
 >
 > This wiki is the central knowledge hub for understanding EveryO, exploring its architecture, learning its development workflows, and following its evolution.
 >
-> EveryO is under active development. Features, APIs, and implementation details may change before a stable release.
+> EveryO remains under active development. Releases v0.3.0–v0.5.0 are versioned snapshots of a cumulative CPU-oriented framework, not proof of production deployment certification.
 
 ---
 
@@ -78,7 +86,7 @@ Explore the project through the following documentation areas.
 | **Backend System** | NumPy, TensorFlow, and CUDA integration | [Explore](Backend-System) |
 | **API Reference** | Developer API documentation | [Explore](API-Reference) |
 | **Examples** | Practical implementation guides | [Explore](Examples-and-Tutorials) |
-| **Roadmap** | Planned development milestones | [Explore](Project-Roadmap) |
+| **Roadmap** | Planned development milestones | [Explore](Development-Roadmap) |
 | **Contributing** | Community contribution guidelines | [Read](https://github.com/krishanth7/EveryO/blob/main/CONTRIBUTING.md) |
 
 > [!NOTE]
@@ -386,7 +394,7 @@ EveryO follows an iterative development approach.
 |:---|:---|
 | **Project** | EveryO |
 | **Language** | Python |
-| **Current Package Version** | 0.2.0 |
+| **Current Package Version** | 0.5.0 |
 | **Development Classification** | Alpha |
 | **License** | MIT |
 | **Source Code** | Public GitHub repository |
