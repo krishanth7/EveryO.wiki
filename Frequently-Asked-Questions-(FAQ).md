@@ -1,3 +1,7 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
@@ -1366,7 +1370,7 @@ Start with the repository's contribution guide and open issues.
 | Framework | EveryO |
 | Language | Python |
 | Numerical foundation | NumPy |
-| Declared version | 0.2.0 |
+| Declared version | `0.5.0` |
 | Python requirement | 3.9+ |
 | Tested CI versions | 3.9–3.12 |
 | License | MIT |
