@@ -1,3 +1,7 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
@@ -148,7 +152,7 @@ The current repository security policy lists:
 > [!WARNING]
 > **Version-policy discrepancy**
 >
-> The project's `pyproject.toml` currently declares version `0.2.0`, while the security policy's supported-version table still identifies `0.1.x`.
+> The current published version is `0.5.0`. Verify supported versions against the repository's SECURITY.md; release evidence does not establish independent penetration testing.
 >
 > Therefore, this Wiki cannot confirm the formal security-support status of `0.2.x`. The maintainer should reconcile the version table in `SECURITY.md`.
 
@@ -998,7 +1002,7 @@ Public advisories should be released in coordination with the maintainer and, wh
 
 Update the supported-version table when release policy changes.
 
-The current discrepancy between `0.1.x` security support and `0.2.0` package metadata should be resolved by a maintainer-approved documentation change.
+Any mismatch with the published v0.5.0 support policy requires maintainer review.
 
 ---
 
