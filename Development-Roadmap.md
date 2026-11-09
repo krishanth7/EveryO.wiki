@@ -1,3 +1,7 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
@@ -8,7 +12,7 @@
 **Build · Verify · Improve · Release**
 
 [![Project](https://img.shields.io/badge/Project-EveryO-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
-[![Version](https://img.shields.io/badge/Package_Version-0.2.0-7C3AED?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/pyproject.toml)
+[![Version](https://img.shields.io/badge/Package_Version-0.5.0-7C3AED?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/pyproject.toml)
 [![Status](https://img.shields.io/badge/Development-Alpha-F59E0B?style=for-the-badge)](https://github.com/krishanth7/EveryO)
 [![License](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/LICENSE)
 
@@ -80,7 +84,7 @@ The next stage of development should emphasize evidence-based reliability.
 
 | Area | Current Position |
 |:---|:---|
-| Package version | 0.2.0 |
+| Package version | 0.5.0 |
 | Development classification | Alpha |
 | Core tensor engine | Implemented |
 | Automatic differentiation | Implemented |
@@ -156,7 +160,7 @@ The repository currently declares:
 ```toml id="roadmap-version"
 [project]
 name = "everyo"
-version = "0.2.0"
+version = "0.5.0"
 requires-python = ">=3.9"
 ```
 
