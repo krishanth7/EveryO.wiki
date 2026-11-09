@@ -1,3 +1,7 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
@@ -943,7 +947,7 @@ Recommended record:
 experiment:
   name: baseline-classifier
   framework: everyo
-  framework_version: "0.2.0"
+  framework_version: "0.5.0"
 
 training:
   epochs: 10
