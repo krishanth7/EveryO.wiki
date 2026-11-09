@@ -1,13 +1,19 @@
+> **EveryO documentation · v0.5.0**
+> Current source: [v0.5.0 release](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0) · [Installation](Installation) · [Quick Start](Quick-Start) · [API](API-Reference) · [Release Process](Release-Process)
+> **Scope:** CPU-first research framework. Independent production certification, external penetration testing, and sustained deployed-load qualification are **not** established.
+
 
 <div align="center">
 
 # Release Process
 
+**Published releases:** [v0.3.0](https://github.com/krishanth7/EveryO/releases/tag/v0.3.0) · [v0.4.0](https://github.com/krishanth7/EveryO/releases/tag/v0.4.0) · **[v0.5.0](https://github.com/krishanth7/EveryO/releases/tag/v0.5.0)**. Release publication is not independent production certification.
+
 ### EveryO — Official Release Management & Software Distribution Guide
 
 **Plan · Validate · Package · Approve · Publish · Verify**
 
-[![EveryO](https://img.shields.io/badge/EveryO-v0.2.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
+[![EveryO](https://img.shields.io/badge/EveryO-v0.5.0-2563EB?style=for-the-badge)](https://github.com/krishanth7/EveryO)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](https://github.com/krishanth7/EveryO/blob/main/LICENSE)
 [![Packaging](https://img.shields.io/badge/Packaging-setuptools-3775A9?style=for-the-badge)](https://packaging.python.org/)
@@ -144,7 +150,7 @@ The following configuration is verified from the repository's `pyproject.toml`.
 | Property | Value |
 |:---|:---|
 | Distribution name | `everyo` |
-| Declared version | `0.2.0` |
+| Declared version | `0.5.0` |
 | Python requirement | `>=3.9` |
 | License | MIT |
 | Build backend | `setuptools.build_meta` |
@@ -165,7 +171,7 @@ build-backend = "setuptools.build_meta"
 ```toml id="1c7b5h"
 [project]
 name = "everyo"
-version = "0.2.0"
+version = "0.5.0"
 requires-python = ">=3.9"
 ```
 
@@ -236,9 +242,9 @@ EveryO should still document compatibility impacts and provide migration guidanc
 
 | Scenario | Illustrative Version |
 |:---|:---|
-| Current declared version | `0.2.0` |
-| Bug-fix release | `0.2.1` |
-| Feature release | `0.3.0` |
+| Current declared version | `0.5.0` |
+| Illustrative bug-fix release | `0.5.1` |
+| Illustrative feature release | `0.6.0` |
 | First stable major release | `1.0.0` |
 
 These are examples, not approved future release numbers.
